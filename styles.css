@@ -301,3 +301,78 @@ h1 {
 .primary-btn:active {
     transform: translateY(0);
 }
+
+/* Footer Styles */
+.app-footer {
+    width: 100%;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--surface-border);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.project-description {
+    background: var(--surface-color);
+    padding: 1.2rem;
+    border-radius: 12px;
+    border: 1px solid var(--surface-border);
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.project-description strong {
+    color: var(--text-main);
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.footer-profile {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background: var(--surface-color);
+    padding: 1.5rem;
+    border-radius: 16px;
+    border: 1px solid var(--surface-border);
+    flex: 1;
+    min-width: 250px;
+}
+
+.circular-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent-color);
+}
+
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-info p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.footer-info strong {
+    color: var(--text-main);
+}
+
+.copyright {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    padding-top: 1rem;
+}
